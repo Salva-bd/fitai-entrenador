@@ -1,0 +1,22 @@
+{
+  "name": "FITAI · Entrenador personal",
+  "short_name": "FITAI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d130f",
+  "theme_color": "#101812",
+  "description": "Tu entrenador personal inteligente para entrenar en casa.",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
